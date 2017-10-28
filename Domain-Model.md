@@ -5,8 +5,18 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 ![](https://www.lucidchart.com/publicSegments/view/81c9b14c-4c53-47d1-afe3-a6d021d87d98/image.png)
 
 ### Target
-- put class diagram with properties and methods.
+
+|Target|
+|------|
+|- name:**string**<br>- methods:**Set&lt;Method&gt;**<br>- tags:**Set&lt;Tag&gt;**|
+|+ tag()<br>+ getTags()<br>+ getMethods()<br>+ addMethod()<br>+ getName()|
+
 ### Tag
+
+|Tag|
+|---|
+|- name:**string**|
+|+ getName()|
 
 ### Method
 
@@ -31,7 +41,7 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 |TagNotification|
 |---------------|
-|- tags:**Set<Tag>**|
+|- tags:**Set&lt;Tag&gt;**|
 |+ send()<br>+ getTags()|
 
 #### Invariants
@@ -42,7 +52,7 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 |TargetNotification|
 |------------------|
-|- tags:**Set<Target>**|
+|- tags:**Set&lt;Target&gt;**|
 |+ send()<br>+ getTargets()|
 
 #### Invariants
@@ -52,7 +62,7 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 ### Entities
 
-- `Notification` (therefore, descendants `TagNotification` and `TargetNotification as well)
+- `Notification` (therefore, descendants `TagNotification` and `TargetNotification` as well)
 - `Target`
 
 The `Notification` class (as well as it's descendants) is considered an entity because we need to be able to identify that two `Notification` instances are the same, regardless if the properties of those instances match. For example, a `Notification` progresses through various statuses, such as `SENT` or `CANCELLED`, that indicate the state of that `Notification`. It is vital that when presented two `Notification` instances with different status values (such as when a notification is being updated to a `CANCELLED` status, for example), that we know that it dealing with the same notification.
