@@ -8,6 +8,6 @@ Noti was built with several use cases in mind, all aggregating up to a single pu
 
 The actors represent external systems that are associated with the various use cases of Noti. At the current time the following actors have been identified as playing a role in the use cases:
 
-- Client -> Represents a client of Noti. This client leverages the external interface Noti offers to send notifications.
-- SMS Service -> Represents a downstream, 3rd-party service that specializes in sending SMS.
-- Email Service -> Represents a downstream, 3rd-party service that specializes in sending emails.
+- **Client** -> Represents a client of Noti. This client leverages the external interface Noti offers to send notifications.
+- **SMS Service** -> Represents a downstream, 3rd-party service that specializes in sending SMS.
+- **Email Service** -> Represents a downstream, 3rd-party service that specializes in sending emails.
