@@ -12,6 +12,8 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 ### Notification
 
+![](https://www.lucidchart.com/publicSegments/view/861d906a-b19e-45f4-a0a0-37a6ae124a5f/image.png)
+
 #### Invariants
 
 - Cannot be put into a `CANCELLED` state once it has reached a `SENT` state.
