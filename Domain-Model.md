@@ -10,9 +10,17 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 ### Method
 
+|   Method   |
+|------------|
+|- type:**MethodType**<br>- value:**string**|
+|+ getType()<br>+ getValue()|
+
 ### Notification
 
-![](https://www.lucidchart.com/publicSegments/view/861d906a-b19e-45f4-a0a0-37a6ae124a5f/image.png)
+|Notification|
+|------------|
+|- message:**string**<br>- status:**NotificationStatus**<br>- method:**Method**<br>- sentAt:**Date**<br>- sendAt:**Date**|
+|+ send()<br>+ getMessage()<br>+ getStatus()<br>+ getMethod()<br>+ setStatus()<br>+ getSendAt()<br>+ setSendAt()|
 
 #### Invariants
 
@@ -21,16 +29,25 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 ### TagNotification
 
+|TagNotification|
+|---------------|
+|- tags:**Set<Tag>**|
+|+ send()<br>+ getTags()|
+
 #### Invariants
 
 - Cannot be associated with two `tags` that have same value.
 
 ### TargetNotification
 
-- Cannot be associated with two `targets` that have the same identity.
+|TargetNotification|
+|------------------|
+|- tags:**Set<Target>**|
+|+ send()<br>+ getTargets()|
 
 #### Invariants
 
+- Cannot be associated with two `targets` that have the same identity.
 - Cannot be sent to `targets` that do not have a `method` matching one of the `notification's` `methods`.
 
 ### Entities
