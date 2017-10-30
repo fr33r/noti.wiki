@@ -6,6 +6,10 @@ Noti has been designed and continues to evolve based on domain-driven design pri
 
 ### Target
 
+A `target` is the recipient of a `notification`. Each `target` can be reached using one or more of its `methods`. `Targets` can receive a `notification` that is explicitly tailored to them, or a `notification` that is directed at one or more `tags` that the `target` is associated with.
+
+Each `target` has a name, typically assigned an easily recognizeable and meaningful identifier by the client that created it. A single `target` must have at least one `method`, and there must not be two `methods` associated to the `target` with the same value. `Targets` are usually `tagged` in order to construct meaningful "groups" of `targets`. `Notifications` can then be sent to one or more `tags`
+
 |Target|
 |------|
 |- name:**string**<br>- methods:**Set&lt;Method&gt;**<br>- tags:**Set&lt;Tag&gt;**|
