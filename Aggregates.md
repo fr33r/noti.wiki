@@ -45,3 +45,5 @@ Once coming to the conclusion that `Audience` should be modeled as an entity, we
 ### References
 
 - Pages 125 - 135 in Domain Driven Design: Tackling Complexity in the Heart of Software by Eric Evans.
+- https://vimeo.com/33708293
+- http://dddcommunity.org/library/vernon_2011/
