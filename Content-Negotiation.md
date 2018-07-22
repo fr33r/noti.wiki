@@ -15,11 +15,7 @@
 Noti has been implemented to support proactive negotiation. Issuing requests using the `Accept*` headers will result in Noti determining the resource representation that "best" satisfies the criteria specified based on an internal algorithm. 
 
 ### Algorithm
-Although [RFC7231](https://tools.ietf.org/html/rfc7231#section-3.4.1) is comprehensive from defining the syntax and semantics of the various components of content negotiation, it does not proceed to describe a formal algorithm for origin servers to use when selecting representations based on the `Accept*` headers. Due to this, the algorithms are specific to each origin server leading to varying implementations such the [`Apache 2.2` algorithm](http://httpd.apache.org/docs/2.2/en/content-negotiation.html#algorithm). To provide transparency on our proactive negotiation behavior, the algorithm is detailed below:
-
-1.
-
-Please keep in mind that this algorithm is subject to future improvements that will be documented here.
+Although [RFC7231](https://tools.ietf.org/html/rfc7231#section-3.4.1) is comprehensive from defining the syntax and semantics of the various components of content negotiation, it does not proceed to describe a formal algorithm for origin servers to use when selecting representations based on the `Accept*` headers. Due to this, the algorithms are specific to each origin server leading to varying implementations such the [`Apache 2.2` algorithm](http://httpd.apache.org/docs/2.2/en/content-negotiation.html#algorithm). Noti defers to the algorithm implemented within the [`Request#selectVariant`](https://docs.oracle.com/javaee/7/api/javax/ws/rs/core/Request.html#selectVariant-java.util.List-) method.
 
 ## Reactive
 [Reactive (agent-driven) negotiation](https://tools.ietf.org/html/rfc7231#section-3.4.2) is the opposite of proactive negotiation, since the client or "agent" holds the power of choosing the representation. Using reactive negotiation, the origin server replies to the client's  request for a resource representation with a [`300 (Multiple Choices)`](https://tools.ietf.org/html/rfc7231#section-6.4.1) response that lists the various representations supported for the resource in the form of URIs and additional helpful metadata. The client can then choose to issue a subsequent request to one of the provided URIs using the metadata to retrieve a representation it desires.
