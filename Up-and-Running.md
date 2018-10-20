@@ -14,7 +14,7 @@ The output of the packaging will be a shaded (also referred to as "fat" or "uber
 
 ### Docker Compose
 
-When running `noti` locally or in a testing environment, we _strongly_ recommend using [Docker Compose](https://docs.docker.com/compose/). Within the `/docker` directory lies [a special file](https://docs.docker.com/compose/compose-file/) named `docker-compose.yaml`. This file defines the [Docker](https://www.docker.com/) configuration for `noti`, as well it's dependencies. Once you have Docker Compose installed, run the following command in the project's root directory to boot up `noti` and it's dependencies:
+When running `noti` locally or in a testing environment, we _strongly_ recommend using [Docker Compose](https://docs.docker.com/compose/). Within the `/docker` directory lies [a special file](https://docs.docker.com/compose/compose-file/) named `docker-compose.yml`. This file defines the [Docker](https://www.docker.com/) configuration for `noti`, as well it's dependencies. Once you have Docker Compose installed, run the following command in the project's root directory to boot up `noti` and it's dependencies:
 
 ```bash
 docker-compose --file ./docker/docker-compose.yml up
