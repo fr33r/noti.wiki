@@ -38,6 +38,11 @@ Noti is currently equipped to serve representations in the following media type 
 - `application/json` (JSON)
 - `application/xml` (XML)
 - `application/vnd.siren+json` ([Siren](https://github.com/kevinswiber/siren))
+- `application/yaml` (YAML)
+- `application/x-yaml` (YAML)
+- `text/yaml` (YAML)
+- `text/x-yaml` (YAML)
+- `text/vnd.yaml` (YAML)
 
 #### To Be Supported
 The following media type formats are in the works, so check back for support:
