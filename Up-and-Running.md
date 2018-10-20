@@ -1,5 +1,3 @@
-## Up and Running
-
 So you wanna send notifications, do ya? I think we know a service.
 
 ### Build and Package
