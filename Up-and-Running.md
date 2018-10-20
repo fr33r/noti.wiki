@@ -2,52 +2,22 @@
 
 So you wanna send notifications, do ya? I think we know a service.
 
-### Build and Run
+### Build and Package
 
-`noti` is built and packaged using `Apache Maven`. Once you have `Maven` is installed, start by changing into the project root directory (the folder with `pom.xml`) and go ahead and run this command:
+`noti` is built and packaged using [`Apache Maven`](https://maven.apache.org/). Once you have `Maven` installed, start by changing into the project root directory (the folder with `pom.xml`) and run this command:
 
 ```bash
 mvn package
 ```
 
-Fire it up with:
-
-```bash
-java -jar target/noti-1.0.0-SNAPSHOT.jar server ./src/main/java/configuration/configuration.yml
-``` 
-
-### Docker
-
-An alternative to building, packaging, and running `noti` on your machine, there is a Docker container available 🎉! However, `noti` must communicate with it's database using environment variables for configuration. There are two ways to set this up:
-
-Using MySQL Docker Container:
-```bash
-TBD
-```
-
-Using MySQL Installation:
-```bash
-TBD
-```
+The output of the packaging will be a shaded (also referred to as "fat" or "uber") `.jar` file, which can be found in the `/target` directory.
 
 ### Docker Compose
 
-TBD
+When running `noti` locally or in a testing environment, we _strongly_ recommending using [Docker Compose](https://docs.docker.com/compose/). Within the `/docker` directory lies [a special file](https://docs.docker.com/compose/compose-file/) named `docker-compose.yaml`. This file defines the [Docker](https://www.docker.com/) configuration for `noti`, as well it's dependencies. Once you have Docker Compose installed, run the following command in the project's root directory to boot up `noti` and it's dependencies:
 
-### Environment Variables
+```bash
+docker-compose --file ./docker/docker-compose.yml up
+```
 
-`noti` is configured to substitute several (potentially sensitive) values in `configuration.yml` using environment variables. Below are the environment variables that must be set to get `noti` up and running:
-
-| Variable Name   	    | Value Description                                                                  |
-|---	                    |---                                                                                 |
-| `$DB_NAME`  	            | The database name that `noti` interacts with.                                      |
-| `$DB_HOST`  	            | The host of the database server that `noti` connected to.                          |
-| `$DB_PORT`  	            | The port on the database server that receives connections from `noti`.             |
-| `$DB_USER`  	            | The username of the database user `noti` connects as.                              |
-| `$DB_PASSWORD`  	    | The secret password `noti` must know to connect to the database server.            |
-| `$SMS_ACCOUNT_SID`  	    | The identifier of the account that `noti` uses with the 3rd party SMS service.     |
-| `$SMS_ACCOUNT_AUTH_TOKEN` | The auth token required for `noti` to interact with the 3rd party SMS service.     |
-
-### Metrics
-
-TBD
+> NOTE: When this command is ran, the output of each Docker container is interleaved to standard output. Control is not provided back to the shell. If you would like to start up `noti` (and it's dependencies) in the background, provide the `-d` (`--detach`) option: `docker-compose --file ./docker/docker-compose.yml up -d`.
