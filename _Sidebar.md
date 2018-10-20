@@ -2,5 +2,5 @@
   - [Model](https://github.com/freerjm/noti/wiki/Domain-Model)
   - [Ubiquitous Language](https://github.com/freerjm/noti/wiki/Ubiquitous-Language)
   - Modules
-- Up and Running
+- [Up and Running](https://github.com/freerjm/noti/wiki/Up-and-Running)
 - Architecture
