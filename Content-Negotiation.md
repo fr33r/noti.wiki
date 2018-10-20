@@ -1,6 +1,3 @@
-# Content Negotiation
-
-
 ## Proactive
 [Proactive (server-driven) negotiation](https://tools.ietf.org/html/rfc7231#section-3.4.1) involves deferring resource representation selection to the origin server. The client or "agent" specifies a set of criteria using explicit proactive negotiation headers, referred to as the `Accept*` headers ([`Accept`](https://tools.ietf.org/html/rfc7231#section-5.3.2), [`Accept-Language`](https://tools.ietf.org/html/rfc7231#section-5.3.5), [`Accept-Encoding`](https://tools.ietf.org/html/rfc7231#section-5.3.4), [`Accept-Charset`](https://tools.ietf.org/html/rfc7231#section-5.3.3)) that the origin server can use to select an available and compatible representation.
 
