@@ -1,6 +1,8 @@
 - Domain
   - [Model](https://github.com/freerjm/noti/wiki/Domain-Model)
   - [Ubiquitous Language](https://github.com/freerjm/noti/wiki/Ubiquitous-Language)
-  - Modules
+  - Modules (TBD)
 - [Up and Running](https://github.com/freerjm/noti/wiki/Up-and-Running)
-- Architecture
+- [Testing](https://github.com/freerjm/noti/wiki/Testing)
+- [Content Negotiation](https://github.com/freerjm/noti/wiki/Content-Negotiation)
+- Architecture (TBD)
