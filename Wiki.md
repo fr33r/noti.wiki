@@ -24,7 +24,7 @@ Modern software applications are likely to have some aspect that issues notifica
     - [Jaeger Tracing & OpenTracing]()
     - [HTTP & REST]()
     - [Applied Design Patterns]()
-5. [Major Dependencies]()
+5. [Major System Dependencies]()
     - [Jaeger Tracing]()
     - [MySQL]()
     - [Apache Kafka]()
