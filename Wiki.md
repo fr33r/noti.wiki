@@ -10,6 +10,7 @@ Modern software applications are likely to have some aspect that issues notifica
 
 1. [Up & Running]()
 2. [Development]()
+    - [Code Formatting]()
     - [Testing]()
 3.  [Code Documentation]()
 4. [Design & Architecture]()
