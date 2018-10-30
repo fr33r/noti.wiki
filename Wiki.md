@@ -10,7 +10,7 @@ Modern software applications are likely to have some aspect that issues notifica
 
 1. [Up & Running](https://github.com/freerjm/noti/wiki/Up-and-Running)
 2. [Development]() - TBD
-    - [Code Formatting]() - TBD
+    - [Code Formatting](https://github.com/freerjm/noti/wiki/Code-Formatting)
     - [Testing](https://github.com/freerjm/noti/wiki/Testing)
 3.  [Code Documentation]() - TBD
 4. [Design & Architecture]() - TBD
