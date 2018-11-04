@@ -1,6 +1,4 @@
-How does this even work?
-
-### Notification Send Flow
+### Event Sequence
 
 The most critical flow within the system is the notification send flow. Clients of `noti` indicate that they would like to create a notification, and `noti` takes care of the rest.
 
