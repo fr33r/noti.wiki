@@ -12,8 +12,8 @@ Modern software applications are likely to have some aspect that issues notifica
 2. [Development](https://github.com/freerjm/noti/wiki/Development)
     - [Code Formatting](https://github.com/freerjm/noti/wiki/Code-Formatting)
     - [Testing](https://github.com/freerjm/noti/wiki/Testing)
-3.  [Code Documentation]() - TBD
-4. [Design & Architecture]() - TBD
+    - [Code Documentation]() - TBD
+3. [Design & Architecture]() - TBD
     - [Content Negotiation](https://github.com/freerjm/noti/wiki/Content-Negotiation)
     - [Conditional Requests]() - TBD
     - [Cross Origin Resource Sharing (CORS)]() - TBD
@@ -26,10 +26,10 @@ Modern software applications are likely to have some aspect that issues notifica
     - [HTTP & REST]() - TBD
     - [Applied Design Patterns]() - TBD
     - [Use Case Diagram](https://github.com/freerjm/noti/wiki/Use-Cases)
-5. [Major System Dependencies]() - TBD
+4. [Major System Dependencies]() - TBD
     - [Jaeger Tracing]() - TBD
     - [MySQL]() - TBD
     - [Apache Kafka]() - TBD
     - [Schema Registry]() - TBD
-6. [Metrics]() - TBD
+5. [Metrics]() - TBD
     - [Graphite & Grafana]() - TBD
