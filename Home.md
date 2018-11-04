@@ -20,7 +20,8 @@ Modern software applications are likely to have some aspect that issues notifica
     - [Database Entity Relationship Diagram]() - TBD
     - [Ubiquitous Language]() - TBD
     - [Domain Model]() - TBD
-    - [System Sequence Diagram]() - TBD
+    - [System Sequences]()
+        - [Notification Send Sequence](https://github.com/freerjm/noti/wiki/Notification-Send-Flow)
     - [Jaeger Tracing & OpenTracing]() - TBD
     - [HTTP & REST]() - TBD
     - [Applied Design Patterns]() - TBD
