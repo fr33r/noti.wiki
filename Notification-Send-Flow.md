@@ -4,7 +4,7 @@ The most critical flow within the system is the notification send flow. Clients 
 
 **NOTE:** The components in green are repeated for _each_ message within a notification.
 
-![](https://www.lucidchart.com/publicSegments/view/62914bba-2190-4110-9bd9-4d42628bc46b/image.png)
+![](https://www.lucidchart.com/publicSegments/view/31de0aa7-7440-4999-95cb-e1dc7141ca97/image.png)
 
 #### Flow Participants
 
