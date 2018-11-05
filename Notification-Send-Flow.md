@@ -12,13 +12,13 @@ There are several different "participants" within the notification send flow tha
 
 - Client
   - Responsible for initiating the flow by issuing a request to `noti` to create a new notification. 
-- [`noti`]()
+- [`noti`](https://github.com/freerjm/noti)
   - Responsible for receiving the requests for the client, and orchestrating the flow of data downstream to `noti`'s database and message queue.
 - Database (DB)
   - The primary storage for all notifications processed within the system. 
 - Queue
   - The durable message queue in which all notification messages are processed from.
-- [`noti-consumer`]()
+- [`noti-consumer`](https://github.com/freerjm/noti-consumer)
   - Responsible for retrieving notification messages from the queue and passing them to the external provider.
 - [`noti-ambassador`]()
   - Serves as a liaison between `noti` and the external provider by providing updates from the external provider to `noti`.
